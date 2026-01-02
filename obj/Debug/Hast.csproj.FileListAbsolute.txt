@@ -1,0 +1,11 @@
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\Hast.exe.config
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\Hast.exe
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\Hast.pdb
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\obj\Debug\Hast.csproj.AssemblyReference.cache
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\obj\Debug\Hast.csproj.SuggestedBindingRedirects.cache
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\obj\Debug\Hast.Form1.resources
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\obj\Debug\Hast.Properties.Resources.resources
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\obj\Debug\Hast.csproj.GenerateResource.cache
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\obj\Debug\Hast.csproj.CoreCompileInputs.cache
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\obj\Debug\Hast.exe
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\obj\Debug\Hast.pdb

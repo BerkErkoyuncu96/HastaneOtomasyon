@@ -1,0 +1,176 @@
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\Hast.exe.config
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\Hast.exe
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\Hast.pdb
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\obj\Debug\Hastane Kayıt.csproj.AssemblyReference.cache
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\obj\Debug\Hastane Kayıt.csproj.SuggestedBindingRedirects.cache
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\obj\Debug\Hast.Form1.resources
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\obj\Debug\Hast.Properties.Resources.resources
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\obj\Debug\Hastane Kayıt.csproj.GenerateResource.cache
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\obj\Debug\Hastane Kayıt.csproj.CoreCompileInputs.cache
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\obj\Debug\Hast.exe
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\obj\Debug\Hast.pdb
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\Microsoft.ReportViewer.Design.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\Microsoft.ReportViewer.WebDesign.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\Microsoft.ReportViewer.WebForms.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\EnvDTE.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\stdole.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\de\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\es\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\fr\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\it\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\ja\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\ko\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\pt\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\ru\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\zh-CHS\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\zh-CHT\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\de\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\es\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\fr\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\it\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\ja\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\ko\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\pt\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\ru\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\obj\Debug\Hast.Raporlar.resources
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hast\obj\Debug\Hastane Kayıt.csproj.CopyComplete
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\Hast.exe.config
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\Hast.exe
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\Hast.pdb
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\Microsoft.ReportViewer.Design.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\Microsoft.ReportViewer.WebDesign.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\Microsoft.ReportViewer.WebForms.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\EnvDTE.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\stdole.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\de\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\es\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\fr\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\it\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\ja\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\ko\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\pt\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\ru\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\zh-CHS\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\zh-CHT\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\de\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\es\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\fr\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\it\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\ja\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\ko\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\pt\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\ru\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\obj\Debug\Hastane Kayıt.csproj.AssemblyReference.cache
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\obj\Debug\Hastane Kayıt.csproj.SuggestedBindingRedirects.cache
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\obj\Debug\Hast.Form1.resources
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\obj\Debug\Hast.Grafikler.resources
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\obj\Debug\Hast.Properties.Resources.resources
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\obj\Debug\Hast.Raporlar.resources
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\obj\Debug\Hastane Kayıt.csproj.GenerateResource.cache
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\obj\Debug\Hastane Kayıt.csproj.CoreCompileInputs.cache
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\obj\Debug\Hastane Kayıt.csproj.CopyComplete
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\obj\Debug\Hast.exe
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\obj\Debug\Hast.pdb
+C:\Users\CAS\OneDrive\Masaüstü\SQL+C#\Hasta Kayıt Otomasyon\obj\Debug\Hast.İstatistikler.resources
